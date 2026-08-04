@@ -1,5 +1,5 @@
 mediapipe
 pyautogui
 comtypes
-cv2
+Opne cv
 pycaw
